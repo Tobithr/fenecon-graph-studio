@@ -1,0 +1,7 @@
+node_modules/
+dist/
+tsconfig.tsbuildinfo
+*.zip
+!FENECON-Graph-Studio-Mac.zip
+!FENECON-Graph-Studio-Windows.zip
+.DS_Store
